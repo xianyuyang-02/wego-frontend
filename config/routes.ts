@@ -5,6 +5,11 @@ export default [
     routes: [{path: '/user/login', component: './User/Login'}, {path: '/user/register', component: './User/Register'}]
   },
   {path: '/welcome', layout: false, icon: 'smile', component: './Welcome', name: '首页', hideInMenu: true},
+
+  {name: '我要交友', path: '/post/find', icon: 'smile',component: 'post/find', layout: false,hideInMenu: true},
+
+  {name: '发帖子', path: '/post/add',icon: 'smile', component: 'post/add', layout: false,hideInMenu: true},
+
   {
     path: '/admin',
     icon: 'crown',

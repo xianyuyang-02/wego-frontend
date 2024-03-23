@@ -4,7 +4,7 @@ import '@umijs/max';
 import React from 'react';
 
 const Footer: React.FC = () => {
-  const defaultMessage = '聪ζ';
+  const defaultMessage = '咸余洋ζ';
   const currentYear = new Date().getFullYear();
   return (
     <DefaultFooter
@@ -15,18 +15,18 @@ const Footer: React.FC = () => {
       links={[
         {
           key: 'github',
-          title: '聪ζ',
-          href: 'https://github.com/lhccon',
+          title: '咸余洋ζ',
+          href: 'https://github.com/666-4',
           blankTarget: true,
         },
         {
           key: 'shortDog',
           title: (
             <>
-              <GithubOutlined /> wanwu产物-微狗源码
+              <GithubOutlined /> 咸余洋blog
             </>
           ),
-          href: 'https://github.com/lhccong/short-link-dog-backend',
+          href: 'https://666-4.github.io/',
           blankTarget: true,
         },
       ]}

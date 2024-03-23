@@ -67,7 +67,7 @@ const Login: React.FC = () => {
             minWidth: 280,
             maxWidth: '75vw',
           }}
-          title="WeGo🐶"
+          title="CHAO🐶"
           subTitle={'旨在提供一个用户友好、实时交流的平台。'}
           initialValues={{
             autoLogin: true,
